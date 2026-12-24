@@ -1,0 +1,65 @@
+name: Bug 报告 / Bug report
+description: 客户端或服务端出现异常行为 / Something is not working as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先搜索已有 Issue，避免重复。请勿在 Issue 中粘贴密码、token、内网地址等敏感信息。
+        Thanks for reporting! Please search existing issues first, and never paste passwords, tokens or private addresses.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台 / Platform
+      options:
+        - macOS
+        - Windows
+        - Web
+        - iOS
+        - Android
+        - Server (Docker)
+        - Other / 其他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本 / Version
+      description: 客户端版本（设置页或 Release 标签）或服务端版本（`/api/health` 的 version）
+      placeholder: "0.1.0 / 822"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么 / What happened
+      description: 简要描述问题现象 / Describe the problem
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      placeholder: |
+        1. 打开 …
+        2. 点击 …
+        3. 看到 …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为 / Expected behavior
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志或截图 / Logs or screenshots
+      description: 可拖入图片或粘贴相关日志（请先脱敏）/ Drag images or paste logs (redact secrets)
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认 / Checklist
+      options:
+        - label: 我已搜索过已有 Issue，确认不是重复问题 / I searched existing issues
+          required: true
+        - label: 我使用的是最新发布版本 / I am using the latest release

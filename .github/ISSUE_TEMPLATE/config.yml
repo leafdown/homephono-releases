@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 官网 / Website
+    url: https://homephono.com
+    about: HomePhono 官网与功能概览
+  - name: 部署文档 / Deploy guide
+    url: https://homephono.com/deploy
+    about: Docker Compose 部署参数、心情引擎、反代与备份
+  - name: 安全漏洞 / Security vulnerability
+    url: https://github.com/leafdown/homephono-releases/security/advisories/new
+    about: 请勿在公开 Issue 中披露安全问题
