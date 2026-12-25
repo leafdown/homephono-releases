@@ -12,7 +12,8 @@ HomePhono is a self-hosted music server: library indexing, transcoding, lyrics a
 | 平台 Platform | 文件 File | 说明 Notes |
 |---|---|---|
 | macOS 13+ (Apple Silicon) | `HomePhono-<version>.app.zip` | 解压后把 `HomePhonoMac.app` 拖进「应用程序」/ Unzip and move `HomePhonoMac.app` to Applications |
-| Windows 10/11 (x64) | `HomePhono-<version>.win.zip` | 解压后运行 `HomePhono.exe` / Unzip and run `HomePhono.exe` |
+| Windows 10/11 (x64) | `HomePhono-<version>-setup.exe` | 安装包（推荐）：双击安装，创建开始菜单快捷方式，可卸载；默认按用户安装免管理员 / Installer (recommended): per-user install, Start-menu shortcut, uninstall support |
+| Windows 10/11 (x64) | `HomePhono-<version>.win.zip` | 便携版：解压后运行 `HomePhono.exe` / Portable: unzip and run `HomePhono.exe` |
 | 校验 / Checksums | `SHA256SUMS.txt` | 每个发布包附 SHA-256 摘要 / SHA-256 for every asset |
 | iOS / Android | 即将发布 Coming soon | — |
 
